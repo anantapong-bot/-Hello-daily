@@ -1,0 +1,482 @@
+[
+ {
+  "id": "g3-001",
+  "group": 3,
+  "day": 16,
+  "en": "Excuse me, where is the station?",
+  "th": "ขอโทษนะ สถานีอยู่ตรงไหน",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Excuse me, where is the stadium?",
+   "Excuse me, when is the station?"
+  ]
+ },
+ {
+  "id": "g3-002",
+  "group": 3,
+  "day": 16,
+  "en": "Is there a bank near here?",
+  "th": "แถวนี้มีธนาคารไหม",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "Is there a park near here?",
+   "Was there a bank near here?"
+  ]
+ },
+ {
+  "id": "g3-003",
+  "group": 3,
+  "day": 16,
+  "en": "Go straight and turn left.",
+  "th": "เดินตรงไปแล้วเลี้ยวซ้าย",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "Go straight and turn right.",
+   "Stop here and turn left."
+  ]
+ },
+ {
+  "id": "g3-004",
+  "group": 3,
+  "day": 16,
+  "en": "It is next to the post office.",
+  "th": "อยู่ติดกับที่ทำการไปรษณีย์",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "It is behind the post office.",
+   "It is next to the pet shop."
+  ]
+ },
+ {
+  "id": "g3-005",
+  "group": 3,
+  "day": 17,
+  "en": "How far is it from here?",
+  "th": "จากที่นี่ไกลแค่ไหน",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "How far is it from home?",
+   "How cold is it here?"
+  ]
+ },
+ {
+  "id": "g3-006",
+  "group": 3,
+  "day": 17,
+  "en": "Can I walk there from here?",
+  "th": "เดินไปจากที่นี่ได้ไหม",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Can I talk there from here?",
+   "Can I walk home from here?"
+  ]
+ },
+ {
+  "id": "g3-007",
+  "group": 3,
+  "day": 17,
+  "en": "How long does it take by bus?",
+  "th": "นั่งรถเมล์ไปใช้เวลานานแค่ไหน",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "How long does it take by boat?",
+   "How much is a ticket by bus?"
+  ]
+ },
+ {
+  "id": "g3-008",
+  "group": 3,
+  "day": 17,
+  "en": "Which bus goes to the airport?",
+  "th": "รถเมล์สายไหนไปสนามบิน",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Which bus goes to the station?",
+   "Which bus comes from the airport?"
+  ]
+ },
+ {
+  "id": "g3-009",
+  "group": 3,
+  "day": 18,
+  "en": "I need two tickets to Phuket.",
+  "th": "ขอตั๋วไปภูเก็ตสองใบ",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I need two tickets from Phuket.",
+   "I need two seats to Phuket."
+  ]
+ },
+ {
+  "id": "g3-010",
+  "group": 3,
+  "day": 18,
+  "en": "What time does the train leave?",
+  "th": "รถไฟออกกี่โมง",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "What time does the train arrive?",
+   "What time does the plane leave?"
+  ]
+ },
+ {
+  "id": "g3-011",
+  "group": 3,
+  "day": 18,
+  "en": "Which platform does it leave from?",
+  "th": "รถออกจากชานชาลาไหน",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "Which platform does it come from?",
+   "Which platform do you work on?"
+  ]
+ },
+ {
+  "id": "g3-012",
+  "group": 3,
+  "day": 18,
+  "en": "Excuse me, is this seat taken?",
+  "th": "ขอโทษนะ ที่นั่งนี้มีคนนั่งหรือยัง",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Excuse me, is this seat broken?",
+   "Excuse me, is this bus late?"
+  ]
+ },
+ {
+  "id": "g3-013",
+  "group": 3,
+  "day": 19,
+  "en": "Where is the check-in counter?",
+  "th": "เคาน์เตอร์เช็กอินอยู่ที่ไหน",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Where is the check-out counter?",
+   "Where is the coffee counter?"
+  ]
+ },
+ {
+  "id": "g3-014",
+  "group": 3,
+  "day": 19,
+  "en": "Here is my passport and boarding pass.",
+  "th": "นี่พาสปอร์ตกับบัตรโดยสารของฉัน",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Here is my wallet and boarding pass.",
+   "Here is my ticket and boarding pass."
+  ]
+ },
+ {
+  "id": "g3-015",
+  "group": 3,
+  "day": 19,
+  "en": "I would like a window seat, please.",
+  "th": "ขอที่นั่งริมหน้าต่างหน่อย",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "I would like an aisle seat, please.",
+   "I would like a window shade, please."
+  ]
+ },
+ {
+  "id": "g3-016",
+  "group": 3,
+  "day": 19,
+  "en": "I have one bag to check.",
+  "th": "ฉันมีกระเป๋าที่ต้องโหลดใต้ท้องเครื่องหนึ่งใบ",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "I have one bag to sell.",
+   "I have no bag to check."
+  ]
+ },
+ {
+  "id": "g3-017",
+  "group": 3,
+  "day": 20,
+  "en": "What gate does my flight leave from?",
+  "th": "เที่ยวบินของฉันออกจากเกตไหน",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "What gate does my flight arrive at?",
+   "What gate does my friend leave from?"
+  ]
+ },
+ {
+  "id": "g3-018",
+  "group": 3,
+  "day": 20,
+  "en": "The flight is delayed by one hour.",
+  "th": "เที่ยวบินล่าช้าไปหนึ่งชั่วโมง",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "The flight is delayed by one day.",
+   "The flight is leaving in one hour."
+  ]
+ },
+ {
+  "id": "g3-019",
+  "group": 3,
+  "day": 20,
+  "en": "Please keep your bag with you.",
+  "th": "กรุณาเก็บกระเป๋าไว้กับตัวนะ",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "Please leave your bag with me.",
+   "Please keep your coat with you."
+  ]
+ },
+ {
+  "id": "g3-020",
+  "group": 3,
+  "day": 20,
+  "en": "Do I need to remove my shoes?",
+  "th": "ต้องถอดรองเท้าไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Do I need to remove my shirt?",
+   "Do I need to move my shoes?"
+  ]
+ },
+ {
+  "id": "g3-021",
+  "group": 3,
+  "day": 21,
+  "en": "I have a reservation for tonight.",
+  "th": "ฉันจองห้องไว้สำหรับคืนนี้",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "I have a reservation for two nights.",
+   "I have a reaction for tonight."
+  ]
+ },
+ {
+  "id": "g3-022",
+  "group": 3,
+  "day": 21,
+  "en": "What time is check-out tomorrow morning?",
+  "th": "พรุ่งนี้เช้าเช็กเอาต์กี่โมง",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "What time is breakfast tomorrow morning?",
+   "What time is the shuttle tomorrow morning?"
+  ]
+ },
+ {
+  "id": "g3-023",
+  "group": 3,
+  "day": 21,
+  "en": "Is breakfast included in the price?",
+  "th": "ราคานี้รวมอาหารเช้าไหม",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "Is parking included in the price?",
+   "Is lunch included in the price?"
+  ]
+ },
+ {
+  "id": "g3-024",
+  "group": 3,
+  "day": 21,
+  "en": "Could I have a quiet room?",
+  "th": "ขอห้องที่เงียบหน่อยได้ไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Could I have a bigger room?",
+   "Could I save a quiet room?"
+  ]
+ },
+ {
+  "id": "g3-025",
+  "group": 3,
+  "day": 22,
+  "en": "The air conditioner in my room is broken.",
+  "th": "แอร์ในห้องฉันเสีย",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "The air conditioner in my room is new.",
+   "The shower in my room is broken."
+  ]
+ },
+ {
+  "id": "g3-026",
+  "group": 3,
+  "day": 22,
+  "en": "Can you send someone to fix it?",
+  "th": "ช่วยส่งคนมาซ่อมได้ไหม",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "Can you send someone to feed it?",
+   "Can you send something to fix it?"
+  ]
+ },
+ {
+  "id": "g3-027",
+  "group": 3,
+  "day": 22,
+  "en": "The Wi-Fi password is not working.",
+  "th": "รหัสผ่านไวไฟใช้ไม่ได้",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "The Wi-Fi password is not wrong.",
+   "The Wi-Fi password is too long."
+  ]
+ },
+ {
+  "id": "g3-028",
+  "group": 3,
+  "day": 22,
+  "en": "Could I get extra towels, please?",
+  "th": "ขอผ้าเช็ดตัวเพิ่มหน่อยได้ไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Could I get extra pillows, please?",
+   "Could I get extra coffee, please?"
+  ]
+ },
+ {
+  "id": "g3-029",
+  "group": 3,
+  "day": 23,
+  "en": "I would like to extend my stay.",
+  "th": "ฉันอยากพักต่อ",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "I would like to end my stay.",
+   "I would like to extend my trip."
+  ]
+ },
+ {
+  "id": "g3-030",
+  "group": 3,
+  "day": 23,
+  "en": "Could you call a taxi for me?",
+  "th": "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหม",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Could you call a doctor for me?",
+   "Could you call a taxi for him?"
+  ]
+ },
+ {
+  "id": "g3-031",
+  "group": 3,
+  "day": 23,
+  "en": "Is there a shuttle bus to the airport?",
+  "th": "มีรถรับส่งไปสนามบินไหม",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "Is there a shuttle bus to the beach?",
+   "Is there a shuttle bus from the airport?"
+  ]
+ },
+ {
+  "id": "g3-032",
+  "group": 3,
+  "day": 23,
+  "en": "Thank you for everything, we enjoyed our stay.",
+  "th": "ขอบคุณสำหรับทุกอย่าง เราพักสบายมาก",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Thank you for everything, we ended our stay.",
+   "Thank you for everything, we enjoyed our meal."
+  ]
+ }
+]

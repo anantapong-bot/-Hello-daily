@@ -1,0 +1,422 @@
+[
+ {
+  "id": "g4-001",
+  "group": 4,
+  "day": 24,
+  "en": "I've had a headache all day.",
+  "th": "ฉันปวดหัวมาทั้งวันแล้ว",
+  "distractors": [
+   "ago",
+   "unless"
+  ],
+  "foils": [
+   "I've had a headache all night.",
+   "I've had a haircut all day."
+  ]
+ },
+ {
+  "id": "g4-002",
+  "group": 4,
+  "day": 24,
+  "en": "I think I'm getting a cold.",
+  "th": "ฉันรู้สึกว่ากำลังจะเป็นหวัด",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I think I'm getting a raise.",
+   "I thought I was getting a cold."
+  ]
+ },
+ {
+  "id": "g4-003",
+  "group": 4,
+  "day": 24,
+  "en": "My throat hurts when I swallow.",
+  "th": "เจ็บคอเวลากลืน",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "My throat hurts when I sleep.",
+   "My foot hurts when I walk."
+  ]
+ },
+ {
+  "id": "g4-004",
+  "group": 4,
+  "day": 24,
+  "en": "I didn't sleep well last night.",
+  "th": "เมื่อคืนนอนไม่ค่อยหลับเลย",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "I slept very well last night.",
+   "I didn't sleep well last week."
+  ]
+ },
+ {
+  "id": "g4-005",
+  "group": 4,
+  "day": 25,
+  "en": "Do you have any medicine for headaches?",
+  "th": "มียาแก้ปวดหัวไหม",
+  "distractors": [
+   "unless",
+   "ago"
+  ],
+  "foils": [
+   "Do you have any medicine for allergies?",
+   "Do you take any medicine for headaches?"
+  ]
+ },
+ {
+  "id": "g4-006",
+  "group": 4,
+  "day": 25,
+  "en": "I should drink more water today.",
+  "th": "วันนี้ควรดื่มน้ำให้มากขึ้น",
+  "distractors": [
+   "ago",
+   "unless"
+  ],
+  "foils": [
+   "I should drink more coffee today.",
+   "I should drive more slowly today."
+  ]
+ },
+ {
+  "id": "g4-007",
+  "group": 4,
+  "day": 25,
+  "en": "I need to lie down a bit.",
+  "th": "ขอนอนพักสักหน่อย",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "I need to sit up a bit.",
+   "I don't need to lie down."
+  ]
+ },
+ {
+  "id": "g4-008",
+  "group": 4,
+  "day": 25,
+  "en": "I think I should see a doctor.",
+  "th": "คิดว่าควรไปหาหมอ",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I think I should see a dentist.",
+   "I don't think I should see a doctor."
+  ]
+ },
+ {
+  "id": "g4-009",
+  "group": 4,
+  "day": 26,
+  "en": "I'd like to make an appointment.",
+  "th": "อยากขอนัดคิวหน่อย",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I'd like to make an announcement.",
+   "I'd like to cancel an appointment."
+  ]
+ },
+ {
+  "id": "g4-010",
+  "group": 4,
+  "day": 26,
+  "en": "Do you have any openings tomorrow afternoon?",
+  "th": "พรุ่งนี้บ่ายมีคิวว่างไหม",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Do you have any openings tomorrow morning?",
+   "Did you have any openings yesterday afternoon?"
+  ]
+ },
+ {
+  "id": "g4-011",
+  "group": 4,
+  "day": 26,
+  "en": "What time is my appointment on Friday?",
+  "th": "นัดของฉันวันศุกร์กี่โมง",
+  "distractors": [
+   "ago",
+   "whether"
+  ],
+  "foils": [
+   "What time is my appointment on Monday?",
+   "How long is my appointment on Friday?"
+  ]
+ },
+ {
+  "id": "g4-012",
+  "group": 4,
+  "day": 26,
+  "en": "Could you send me a reminder message?",
+  "th": "ช่วยส่งข้อความเตือนให้หน่อยได้ไหม",
+  "distractors": [
+   "than",
+   "although"
+  ],
+  "foils": [
+   "Could you send me a photo tomorrow?",
+   "Could you send her a reminder message?"
+  ]
+ },
+ {
+  "id": "g4-013",
+  "group": 4,
+  "day": 27,
+  "en": "I need to reschedule my appointment, please.",
+  "th": "ขอเลื่อนนัดหน่อย",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I need to cancel my appointment, please.",
+   "I need to reschedule my lunch, please."
+  ]
+ },
+ {
+  "id": "g4-014",
+  "group": 4,
+  "day": 27,
+  "en": "Can we move it to next week?",
+  "th": "ขอเลื่อนไปสัปดาห์หน้าได้ไหม",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Can we move it to next month?",
+   "Can we cancel it for next week?"
+  ]
+ },
+ {
+  "id": "g4-015",
+  "group": 4,
+  "day": 27,
+  "en": "I'm sorry, I can't make it today.",
+  "th": "ขอโทษ วันนี้ไปไม่ได้",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "I'm sorry, I can't hear you today.",
+   "I'm sorry, I can't make it Friday."
+  ]
+ },
+ {
+  "id": "g4-016",
+  "group": 4,
+  "day": 27,
+  "en": "Something came up, so I'll be late.",
+  "th": "มีเรื่องด่วนเข้ามา เลยจะไปสาย",
+  "distractors": [
+   "ago",
+   "whether"
+  ],
+  "foils": [
+   "Something came up, so I'll be early.",
+   "Something broke, so I'll be late."
+  ]
+ },
+ {
+  "id": "g4-017",
+  "group": 4,
+  "day": 28,
+  "en": "Do you have a minute to talk?",
+  "th": "มีเวลาคุยสักครู่ไหม",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Do you have a minute to walk?",
+   "Did you have a minute to talk?"
+  ]
+ },
+ {
+  "id": "g4-018",
+  "group": 4,
+  "day": 28,
+  "en": "Could you send me the file?",
+  "th": "ช่วยส่งไฟล์ให้หน่อยได้ไหม",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Could you send me the bill?",
+   "Could you send him the file?"
+  ]
+ },
+ {
+  "id": "g4-019",
+  "group": 4,
+  "day": 28,
+  "en": "The meeting starts at half past ten.",
+  "th": "ประชุมเริ่มสิบโมงครึ่ง",
+  "distractors": [
+   "unless",
+   "ago"
+  ],
+  "foils": [
+   "The meeting ends at half past ten.",
+   "The meeting starts at half past two."
+  ]
+ },
+ {
+  "id": "g4-020",
+  "group": 4,
+  "day": 28,
+  "en": "I'll finish this report by this afternoon.",
+  "th": "จะทำรายงานนี้ให้เสร็จก่อนบ่ายนี้",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I'll finish this report by tomorrow afternoon.",
+   "I'll print this report by this afternoon."
+  ]
+ },
+ {
+  "id": "g4-021",
+  "group": 4,
+  "day": 29,
+  "en": "Sorry, I didn't catch what you said.",
+  "th": "ขอโทษ ฟังไม่ทัน เมื่อกี้พูดว่าอะไรนะ",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Sorry, I didn't watch what you said.",
+   "Sorry, I didn't catch what he said."
+  ]
+ },
+ {
+  "id": "g4-022",
+  "group": 4,
+  "day": 29,
+  "en": "Could you explain that one more time?",
+  "th": "ช่วยอธิบายอีกรอบได้ไหม",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Could you play that one more time?",
+   "Could you explain that to them?"
+  ]
+ },
+ {
+  "id": "g4-023",
+  "group": 4,
+  "day": 29,
+  "en": "Let's go over the schedule before lunch.",
+  "th": "มาดูตารางงานกันก่อนมื้อเที่ยง",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Let's go over the schedule after lunch.",
+   "Let's go over the budget before lunch."
+  ]
+ },
+ {
+  "id": "g4-024",
+  "group": 4,
+  "day": 29,
+  "en": "I can't open the file you sent.",
+  "th": "เปิดไฟล์ที่ส่งมาไม่ได้",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I can't find the file you sent.",
+   "I can't open the file you made."
+  ]
+ },
+ {
+  "id": "g4-025",
+  "group": 4,
+  "day": 30,
+  "en": "Thanks a lot for your help this week.",
+  "th": "ขอบคุณมากสำหรับความช่วยเหลือสัปดาห์นี้",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Thanks a lot for your help this morning.",
+   "Thanks a lot for your call this week."
+  ]
+ },
+ {
+  "id": "g4-026",
+  "group": 4,
+  "day": 30,
+  "en": "I'll be out of the office on Monday.",
+  "th": "วันจันทร์จะไม่อยู่ที่ออฟฟิศ",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "I'll be in the office on Monday.",
+   "I'll be out of the office on Sunday."
+  ]
+ },
+ {
+  "id": "g4-027",
+  "group": 4,
+  "day": 30,
+  "en": "Can you cover for me for an hour?",
+  "th": "ช่วยทำงานแทนสักชั่วโมงได้ไหม",
+  "distractors": [
+   "ago",
+   "unless"
+  ],
+  "foils": [
+   "Can you wait for me for an hour?",
+   "Can you cover for me for a week?"
+  ]
+ },
+ {
+  "id": "g4-028",
+  "group": 4,
+  "day": 30,
+  "en": "I'm going home early because I feel sick.",
+  "th": "จะกลับบ้านเร็วเพราะไม่ค่อยสบาย",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "I'm going home early because I feel sleepy.",
+   "I'm going home late because I feel sick."
+  ]
+ }
+]

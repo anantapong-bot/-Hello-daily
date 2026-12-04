@@ -1,0 +1,152 @@
+{
+  "lines": [
+    {
+      "id": 1,
+      "name": "สายที่ 1 ทักทายและพูดคุย",
+      "color": "#1FA06A",
+      "stations": [
+        {
+          "id": "s1-1",
+          "dialogueId": "d1-01",
+          "label": "พบเพื่อนบ้าน",
+          "sub": "Meeting a neighbour"
+        },
+        {
+          "id": "s1-2",
+          "dialogueId": "d1-02",
+          "label": "คุณมาจากไหน",
+          "sub": "Where are you from?"
+        },
+        {
+          "id": "s1-3",
+          "dialogueId": "d1-03",
+          "label": "แผนของวันนี้",
+          "sub": "Plans for today"
+        },
+        {
+          "id": "s1-4",
+          "dialogueId": "d1-04",
+          "label": "คุยเรื่องอากาศ",
+          "sub": "Talking about the weather"
+        },
+        {
+          "id": "s1-5",
+          "dialogueId": "d1-05",
+          "label": "คุยเรื่องวันหยุด",
+          "sub": "A weekend chat"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "สายที่ 2 ร้านอาหาร คาเฟ่ ช้อปปิ้ง",
+      "color": "#2F7FD6",
+      "stations": [
+        {
+          "id": "s2-1",
+          "dialogueId": "d2-01",
+          "label": "สั่งกาแฟ",
+          "sub": "Ordering a coffee"
+        },
+        {
+          "id": "s2-2",
+          "dialogueId": "d2-02",
+          "label": "โต๊ะสำหรับสองคน",
+          "sub": "A table for two"
+        },
+        {
+          "id": "s2-3",
+          "dialogueId": "d2-03",
+          "label": "สั่งอาหาร",
+          "sub": "Ordering a meal"
+        },
+        {
+          "id": "s2-4",
+          "dialogueId": "d2-04",
+          "label": "ซื้อเสื้อ",
+          "sub": "Buying a shirt"
+        },
+        {
+          "id": "s2-5",
+          "dialogueId": "d2-05",
+          "label": "จ่ายเงิน",
+          "sub": "Paying the bill"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "สายที่ 3 เดินทางและโรงแรม",
+      "color": "#F29B1D",
+      "stations": [
+        {
+          "id": "s3-1",
+          "dialogueId": "d3-01",
+          "label": "ถามทาง",
+          "sub": "Asking the way"
+        },
+        {
+          "id": "s3-2",
+          "dialogueId": "d3-02",
+          "label": "นั่งรถบัส",
+          "sub": "Taking the bus"
+        },
+        {
+          "id": "s3-3",
+          "dialogueId": "d3-03",
+          "label": "ที่สถานีรถไฟ",
+          "sub": "At the train station"
+        },
+        {
+          "id": "s3-4",
+          "dialogueId": "d3-04",
+          "label": "เช็กอินที่สนามบิน",
+          "sub": "Checking in at the airport"
+        },
+        {
+          "id": "s3-5",
+          "dialogueId": "d3-05",
+          "label": "เช็กอินที่โรงแรม",
+          "sub": "Checking in at a hotel"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "สายที่ 4 สุขภาพและที่ทำงาน",
+      "color": "#8A5CD0",
+      "stations": [
+        {
+          "id": "s4-1",
+          "dialogueId": "d4-01",
+          "label": "รู้สึกเหนื่อย",
+          "sub": "Feeling tired"
+        },
+        {
+          "id": "s4-2",
+          "dialogueId": "d4-02",
+          "label": "เป็นหวัด",
+          "sub": "Catching a cold"
+        },
+        {
+          "id": "s4-3",
+          "dialogueId": "d4-03",
+          "label": "นัดหมาย",
+          "sub": "Making an appointment"
+        },
+        {
+          "id": "s4-4",
+          "dialogueId": "d4-04",
+          "label": "เปลี่ยนนัด",
+          "sub": "Changing an appointment"
+        },
+        {
+          "id": "s4-5",
+          "dialogueId": "d4-05",
+          "label": "ขอความช่วยเหลือเพื่อนร่วมงาน",
+          "sub": "A favour from a coworker"
+        }
+      ]
+    }
+  ]
+}

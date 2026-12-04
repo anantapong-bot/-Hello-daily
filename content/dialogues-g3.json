@@ -1,0 +1,399 @@
+[
+ {
+  "id": "d3-01",
+  "group": 3,
+  "title": {
+   "en": "Asking the way",
+   "th": "ถามทาง"
+  },
+  "setting": "คุณหลงทางและถามคนแถวนั้นว่าสถานีอยู่ที่ไหน",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "You look lost. Can I help?",
+    "th": "ดูเหมือนคุณหลงทาง ให้ช่วยไหม"
+   },
+   {
+    "who": "you",
+    "en": "Yes, where is the station?",
+    "th": "ค่ะ สถานีอยู่ที่ไหนคะ",
+    "wrong": [
+     "Yes, I would like the chicken soup.",
+     "Yes, I have one bag to check."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Go straight and turn left.",
+    "th": "เดินตรงไปแล้วเลี้ยวซ้าย"
+   },
+   {
+    "who": "you",
+    "en": "Is it far from here?",
+    "th": "ไกลจากที่นี่ไหมคะ",
+    "wrong": [
+     "Is the soup very spicy?",
+     "Is it time for lunch?"
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "No, it is about five minutes.",
+    "th": "ไม่ไกล ประมาณห้านาที"
+   },
+   {
+    "who": "you",
+    "en": "Great, thank you for your help.",
+    "th": "ดีเลย ขอบคุณที่ช่วยนะคะ",
+    "wrong": [
+     "Great, I would like a small latte.",
+     "Sorry, my room is too hot."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d3-02",
+  "group": 3,
+  "title": {
+   "en": "Taking the bus",
+   "th": "นั่งรถบัส"
+  },
+  "setting": "คุณถามวิธีไปสนามบินด้วยรถบัส",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Where are you going today?",
+    "th": "วันนี้คุณจะไปไหน"
+   },
+   {
+    "who": "you",
+    "en": "I am going to the airport.",
+    "th": "ฉันจะไปสนามบิน",
+    "wrong": [
+     "I am allergic to peanuts.",
+     "My name is Tom."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Take bus number twelve from here.",
+    "th": "นั่งรถบัสสายสิบสองจากตรงนี้"
+   },
+   {
+    "who": "you",
+    "en": "How long does it take?",
+    "th": "ใช้เวลานานแค่ไหน",
+    "wrong": [
+     "How much is this cake?",
+     "Where is the fitting room?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "About forty minutes.",
+    "th": "ประมาณสี่สิบนาที"
+   },
+   {
+    "who": "you",
+    "en": "Thank you. Where can I buy tickets?",
+    "th": "ขอบคุณ ซื้อตั๋วได้ที่ไหน",
+    "wrong": [
+     "Thank you. I will have the same.",
+     "Thank you. I feel sick today."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d3-03",
+  "group": 3,
+  "title": {
+   "en": "At the train station",
+   "th": "ที่สถานีรถไฟ"
+  },
+  "setting": "คุณซื้อตั๋วรถไฟไปเชียงใหม่ที่ช่องขายตั๋ว",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Next, please. Where to?",
+    "th": "คนต่อไปค่ะ ไปที่ไหนคะ"
+   },
+   {
+    "who": "you",
+    "en": "One ticket to Chiang Mai, please.",
+    "th": "ขอตั๋วไปเชียงใหม่หนึ่งใบค่ะ",
+    "wrong": [
+     "One latte to go, please.",
+     "Two rooms for tonight, please."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "One way or return?",
+    "th": "เที่ยวเดียวหรือไปกลับคะ"
+   },
+   {
+    "who": "you",
+    "en": "A return ticket, please.",
+    "th": "ขอตั๋วไปกลับค่ะ",
+    "wrong": [
+     "A small latte, please.",
+     "A bigger size, please."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "The train leaves at nine.",
+    "th": "รถไฟออกเก้าโมงค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Which platform does it leave from?",
+    "th": "ออกจากชานชาลาไหนคะ",
+    "wrong": [
+     "Which dish is very spicy?",
+     "Which doctor is here today?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Platform three, on your right.",
+    "th": "ชานชาลาที่สาม ทางขวามือค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Thank you, I will go there now.",
+    "th": "ขอบคุณค่ะ ฉันจะไปที่นั่นเลย",
+    "wrong": [
+     "Thank you, I will have the soup.",
+     "Thank you, it is too expensive."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d3-04",
+  "group": 3,
+  "title": {
+   "en": "Checking in at the airport",
+   "th": "เช็กอินที่สนามบิน"
+  },
+  "setting": "คุณเช็กอินที่เคาน์เตอร์สายการบิน",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Good morning. Passport, please.",
+    "th": "สวัสดีตอนเช้าค่ะ ขอพาสปอร์ตด้วยค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Here is my passport.",
+    "th": "นี่คือพาสปอร์ตของฉันค่ะ",
+    "wrong": [
+     "I would like a vegetarian dish.",
+     "It is a little too expensive."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Do you have any bags to check?",
+    "th": "มีกระเป๋าต้องโหลดไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, I have one bag to check.",
+    "th": "มีค่ะ ฉันมีกระเป๋าหนึ่งใบ",
+    "wrong": [
+     "Yes, I would like some tea.",
+     "No, I am from Thailand."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Would you like a window or an aisle seat?",
+    "th": "ต้องการที่นั่งริมหน้าต่างหรือทางเดินคะ"
+   },
+   {
+    "who": "you",
+    "en": "A window seat, please.",
+    "th": "ขอที่นั่งริมหน้าต่างค่ะ",
+    "wrong": [
+     "A table for two, please.",
+     "A medium coffee, please."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Here is your boarding pass. Gate twelve.",
+    "th": "นี่บัตรโดยสารค่ะ ประตูสิบสอง"
+   },
+   {
+    "who": "you",
+    "en": "Thank you. What time does boarding start?",
+    "th": "ขอบคุณค่ะ เริ่มขึ้นเครื่องกี่โมงคะ",
+    "wrong": [
+     "Thank you. Can I try this on?",
+     "Thank you. Is the soup very spicy?"
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d3-05",
+  "group": 3,
+  "title": {
+   "en": "Checking in at a hotel",
+   "th": "เช็กอินที่โรงแรม"
+  },
+  "setting": "คุณมาถึงโรงแรมและขอสิ่งของที่ต้องการ",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Welcome! Do you have a reservation?",
+    "th": "ยินดีต้อนรับค่ะ จองห้องไว้ไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, I have a reservation for tonight.",
+    "th": "ค่ะ ฉันจองห้องสำหรับคืนนี้ไว้",
+    "wrong": [
+     "Yes, I would like the chicken soup.",
+     "No, the train leaves at nine."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "May I have your name, please?",
+    "th": "ขอทราบชื่อของคุณได้ไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, my name is Anna.",
+    "th": "ได้ค่ะ ฉันชื่อแอนนา",
+    "wrong": [
+     "Yes, the platform is on the right.",
+     "Yes, I need a bigger size."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Here is your key. Breakfast is at seven.",
+    "th": "นี่กุญแจของคุณค่ะ อาหารเช้าเจ็ดโมงค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Is breakfast included in the price?",
+    "th": "ราคารวมอาหารเช้าไหมคะ",
+    "wrong": [
+     "Is the flight delayed by one hour?",
+     "Is this seat taken, please?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Yes, it is. Do you need anything else?",
+    "th": "รวมค่ะ ต้องการอะไรอีกไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Could I get extra towels, please?",
+    "th": "ขอผ้าเช็ดตัวเพิ่มได้ไหมคะ",
+    "wrong": [
+     "Could I get a return ticket, please?",
+     "Could I try this on, please?"
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Of course. I will send them up.",
+    "th": "ได้เลยค่ะ เดี๋ยวส่งขึ้นไปให้ค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Thank you. What time is check-out?",
+    "th": "ขอบคุณค่ะ เช็กเอาต์กี่โมงคะ",
+    "wrong": [
+     "Thank you. Is the soup very spicy?",
+     "Thank you. How much is this cake?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ }
+]

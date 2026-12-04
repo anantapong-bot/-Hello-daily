@@ -1,0 +1,197 @@
+[
+ {
+  "id": "p-01",
+  "level": 1,
+  "type": "read",
+  "prompt": "She ___ a student.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "p-02",
+  "level": 1,
+  "type": "read",
+  "prompt": "Good morning! How are you?",
+  "options": [
+   "At the bus stop.",
+   "It's ten o'clock.",
+   "I'm fine, thank you.",
+   "Yes, I do."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "p-03",
+  "level": 1,
+  "type": "listen",
+  "prompt": "I have two brothers.",
+  "options": [
+   "I have two sisters.",
+   "I have three brothers.",
+   "I have two brothers.",
+   "I have a brother."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "p-04",
+  "level": 2,
+  "type": "read",
+  "prompt": "Yesterday I ___ to the market.",
+  "options": [
+   "went",
+   "go",
+   "going",
+   "goes"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "p-05",
+  "level": 2,
+  "type": "read",
+  "prompt": "How much is this shirt?",
+  "options": [
+   "Yes, it is.",
+   "At two o'clock.",
+   "By bus.",
+   "It's two hundred baht."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "p-06",
+  "level": 2,
+  "type": "listen",
+  "prompt": "I'm going to the store after work.",
+  "options": [
+   "I'm going to the store after lunch.",
+   "I'm going to the store before work.",
+   "I'm going to the stairs after work.",
+   "I'm going to the store after work."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "p-07",
+  "level": 3,
+  "type": "read",
+  "prompt": "If it ___ tomorrow, we will stay home.",
+  "options": [
+   "rain",
+   "rains",
+   "will rain",
+   "rained"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "p-08",
+  "level": 3,
+  "type": "read",
+  "prompt": "I've lived in this city ___ 2019.",
+  "options": [
+   "at",
+   "for",
+   "by",
+   "since"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "p-09",
+  "level": 3,
+  "type": "listen",
+  "prompt": "Could you let me know if the meeting is cancelled?",
+  "options": [
+   "Please tell me when the meeting starts.",
+   "Please tell me if the meeting is called off.",
+   "Please ask me if I want to cancel the meeting.",
+   "Please remind me about tomorrow's meeting."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "p-10",
+  "level": 4,
+  "type": "read",
+  "prompt": "Tom said he would call me back, but he never did. I waited all evening. How did the writer probably feel?",
+  "options": [
+   "Pleased",
+   "Relaxed",
+   "Disappointed",
+   "Proud of Tom"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "p-11",
+  "level": 4,
+  "type": "read",
+  "prompt": "Hardly ___ the office when it started to rain.",
+  "options": [
+   "had I left",
+   "I had left",
+   "I left",
+   "did I leave"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "p-12",
+  "level": 4,
+  "type": "listen",
+  "prompt": "I wasn't aware that the deadline had been moved.",
+  "options": [
+   "I knew the deadline had been moved.",
+   "I forgot to move the deadline.",
+   "I moved the deadline without telling anyone.",
+   "Nobody told me the due date had changed."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "p-13",
+  "level": 5,
+  "type": "read",
+  "prompt": "He said he'd look into it, but I wouldn't hold my breath. What does the speaker mean?",
+  "options": [
+   "Nothing is likely to happen soon.",
+   "He will finish it very quickly.",
+   "He is unable to breathe.",
+   "The speaker will check it personally."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "p-14",
+  "level": 5,
+  "type": "read",
+  "prompt": "Had I known about the delay, I ___ earlier.",
+  "options": [
+   "would leave",
+   "will have left",
+   "would have left",
+   "had left"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "p-15",
+  "level": 5,
+  "type": "listen",
+  "prompt": "She's not exactly thrilled about the new schedule, to put it mildly.",
+  "options": [
+   "She loves the new schedule.",
+   "She is quite unhappy with the new schedule.",
+   "She is mildly pleased with the new schedule.",
+   "She hasn't seen the new schedule yet."
+  ],
+  "answer": 1
+ }
+]

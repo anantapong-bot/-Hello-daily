@@ -1,0 +1,399 @@
+[
+ {
+  "id": "d1-01",
+  "group": 1,
+  "title": {
+   "en": "Meeting a neighbour",
+   "th": "พบเพื่อนบ้าน"
+  },
+  "setting": "คุณทักทายเพื่อนบ้านใหม่ในตอนเช้า",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Good morning! How are you today?",
+    "th": "สวัสดีตอนเช้า วันนี้เป็นอย่างไรบ้าง"
+   },
+   {
+    "who": "you",
+    "en": "I am fine, thank you.",
+    "th": "ฉันสบายดี ขอบคุณ",
+    "wrong": [
+     "The bus leaves at noon.",
+     "I would like some soup."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "My name is Tom. What is your name?",
+    "th": "ผมชื่อทอม คุณชื่ออะไร"
+   },
+   {
+    "who": "you",
+    "en": "My name is Anna.",
+    "th": "ฉันชื่อแอนนา",
+    "wrong": [
+     "It is very hot today.",
+     "Go straight and turn left."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Nice to meet you, Anna.",
+    "th": "ยินดีที่ได้รู้จักนะ แอนนา"
+   },
+   {
+    "who": "you",
+    "en": "Nice to meet you too.",
+    "th": "ยินดีที่ได้รู้จักเหมือนกัน",
+    "wrong": [
+     "It costs two hundred baht.",
+     "The train leaves at nine."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d1-02",
+  "group": 1,
+  "title": {
+   "en": "Where are you from?",
+   "th": "คุณมาจากไหน"
+  },
+  "setting": "คุณคุยกับคนใหม่ที่งานเลี้ยงเล็กๆ",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Hello! Where are you from?",
+    "th": "สวัสดี คุณมาจากไหน"
+   },
+   {
+    "who": "you",
+    "en": "I am from Thailand.",
+    "th": "ฉันมาจากประเทศไทย",
+    "wrong": [
+     "I am fine, thank you.",
+     "I would like a coffee."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Oh, nice! What do you do?",
+    "th": "โอ้ ดีจัง คุณทำงานอะไร"
+   },
+   {
+    "who": "you",
+    "en": "I work as an engineer.",
+    "th": "ฉันทำงานเป็นวิศวกร",
+    "wrong": [
+     "I like green tea very much.",
+     "The station is next to the bank."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "That sounds interesting.",
+    "th": "ฟังดูน่าสนใจนะ"
+   },
+   {
+    "who": "you",
+    "en": "Thank you, I like it a lot.",
+    "th": "ขอบคุณ ฉันชอบมากเลย",
+    "wrong": [
+     "Please turn left at the bank.",
+     "Two tickets to Phuket, please."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d1-03",
+  "group": 1,
+  "title": {
+   "en": "Plans for today",
+   "th": "แผนของวันนี้"
+  },
+  "setting": "คุณคุยกับเพื่อนว่าวันนี้จะทำอะไร",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Do you have any plans today?",
+    "th": "วันนี้คุณมีแผนอะไรไหม"
+   },
+   {
+    "who": "you",
+    "en": "I am going to the market.",
+    "th": "ฉันจะไปตลาด",
+    "wrong": [
+     "I am allergic to peanuts.",
+     "My name is Anna."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Nice! Let us have lunch together.",
+    "th": "ดีเลย ไปกินข้าวกลางวันด้วยกันนะ"
+   },
+   {
+    "who": "you",
+    "en": "Sure, that sounds good.",
+    "th": "ได้เลย ฟังดูดี",
+    "wrong": [
+     "It is next to the post office.",
+     "I have one bag to check."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Where would you like to eat?",
+    "th": "คุณอยากกินที่ไหน"
+   },
+   {
+    "who": "you",
+    "en": "Let us try the noodle shop.",
+    "th": "ลองไปร้านก๋วยเตี๋ยวกันเถอะ",
+    "wrong": [
+     "My flight leaves at six.",
+     "I am from a small town."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Great. See you at noon.",
+    "th": "เยี่ยม เจอกันตอนเที่ยงนะ"
+   },
+   {
+    "who": "you",
+    "en": "See you at noon, bye.",
+    "th": "เจอกันตอนเที่ยง บ๊ายบาย",
+    "wrong": [
+     "The weather is very hot.",
+     "I would like a small latte."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d1-04",
+  "group": 1,
+  "title": {
+   "en": "Talking about the weather",
+   "th": "คุยเรื่องอากาศ"
+  },
+  "setting": "คุณยืนรอรถกับเพื่อนและคุยกันเรื่องอากาศ",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "The weather is nice today.",
+    "th": "วันนี้อากาศดีนะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, it is a lovely day.",
+    "th": "ใช่ เป็นวันที่น่ารักจัง",
+    "wrong": [
+     "Yes, I would like a coffee.",
+     "I think the train is late."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Do you like hot weather?",
+    "th": "คุณชอบอากาศร้อนไหม"
+   },
+   {
+    "who": "you",
+    "en": "Not really, I prefer cool days.",
+    "th": "ไม่ค่อยหรอก ฉันชอบวันที่อากาศเย็น",
+    "wrong": [
+     "Yes, I am from Thailand.",
+     "I have a reservation for tonight."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Then let us get some cold drinks.",
+    "th": "งั้นไปซื้อเครื่องดื่มเย็นๆ กันเถอะ"
+   },
+   {
+    "who": "you",
+    "en": "Good idea, I am very thirsty.",
+    "th": "ความคิดดี ฉันกระหายน้ำมากเลย",
+    "wrong": [
+     "I do not have a passport.",
+     "Please turn left here."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Do you want tea or juice?",
+    "th": "คุณอยากได้ชาหรือน้ำผลไม้"
+   },
+   {
+    "who": "you",
+    "en": "Orange juice, please.",
+    "th": "ขอน้ำส้มค่ะ",
+    "wrong": [
+     "Yes, it is next to the bank.",
+     "I live in a small town."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d1-05",
+  "group": 1,
+  "title": {
+   "en": "A weekend chat",
+   "th": "คุยเรื่องวันหยุด"
+  },
+  "setting": "คุณพบเพื่อนที่ไม่ได้เจอกันนานและคุยเรื่องวันหยุดสุดสัปดาห์",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Hi Anna, it is nice to see you.",
+    "th": "สวัสดีแอนนา ดีใจที่ได้เจอนะ"
+   },
+   {
+    "who": "you",
+    "en": "It is nice to see you too.",
+    "th": "ดีใจที่ได้เจอคุณเหมือนกัน",
+    "wrong": [
+     "I would like a window seat.",
+     "The bill is fine, thanks."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "What are you doing this weekend?",
+    "th": "สุดสัปดาห์นี้คุณจะทำอะไร"
+   },
+   {
+    "who": "you",
+    "en": "I am going to visit my family.",
+    "th": "ฉันจะไปเยี่ยมครอบครัว",
+    "wrong": [
+     "The meeting starts at ten.",
+     "It costs about fifty baht."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "That sounds lovely. Where do they live?",
+    "th": "ฟังดูดีจัง พวกเขาอยู่ที่ไหน"
+   },
+   {
+    "who": "you",
+    "en": "They live in a small town.",
+    "th": "พวกเขาอยู่ในเมืองเล็กๆ",
+    "wrong": [
+     "I work in a big office.",
+     "I usually have toast for breakfast."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Is it far from here?",
+    "th": "ไกลจากที่นี่ไหม"
+   },
+   {
+    "who": "you",
+    "en": "It takes about two hours by bus.",
+    "th": "ใช้เวลาประมาณสองชั่วโมงถ้านั่งรถบัส",
+    "wrong": [
+     "Yes, I would like a large coffee.",
+     "I am sorry, I am very late."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Have a safe trip. Talk to you soon!",
+    "th": "เดินทางปลอดภัยนะ คุยกันใหม่เร็วๆ นี้"
+   },
+   {
+    "who": "you",
+    "en": "Thank you, have a nice day.",
+    "th": "ขอบคุณ ขอให้เป็นวันที่ดีนะ",
+    "wrong": [
+     "Please wait here for a moment.",
+     "The price is a little high."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ }
+]

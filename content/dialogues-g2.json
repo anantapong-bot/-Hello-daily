@@ -1,0 +1,399 @@
+[
+ {
+  "id": "d2-01",
+  "group": 2,
+  "title": {
+   "en": "Ordering a coffee",
+   "th": "สั่งกาแฟ"
+  },
+  "setting": "คุณไปร้านกาแฟและสั่งเครื่องดื่ม",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Hello! What would you like?",
+    "th": "สวัสดีค่ะ รับอะไรดีคะ"
+   },
+   {
+    "who": "you",
+    "en": "Can I get a coffee, please?",
+    "th": "ขอกาแฟหนึ่งแก้วได้ไหมคะ",
+    "wrong": [
+     "Where is the fitting room?",
+     "I am going to the airport."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Sure. Hot or iced?",
+    "th": "ได้ค่ะ ร้อนหรือเย็นคะ"
+   },
+   {
+    "who": "you",
+    "en": "Iced, please, with no sugar.",
+    "th": "เย็น ไม่ใส่น้ำตาลค่ะ",
+    "wrong": [
+     "I would like a window seat.",
+     "Yes, it is a small town."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Anything else for you?",
+    "th": "รับอะไรเพิ่มอีกไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "No, that is all, thanks.",
+    "th": "ไม่ค่ะ แค่นี้ ขอบคุณค่ะ",
+    "wrong": [
+     "It is next to the station.",
+     "Yes, I need a bigger size."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2-02",
+  "group": 2,
+  "title": {
+   "en": "A table for two",
+   "th": "โต๊ะสำหรับสองคน"
+  },
+  "setting": "คุณเข้าร้านอาหารกับเพื่อนหนึ่งคน",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Good evening. How many people?",
+    "th": "สวัสดีตอนเย็นค่ะ มากี่ท่านคะ"
+   },
+   {
+    "who": "you",
+    "en": "A table for two, please.",
+    "th": "ขอโต๊ะสำหรับสองคนค่ะ",
+    "wrong": [
+     "I have one bag to check.",
+     "The train leaves at nine."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Right this way. Here is your menu.",
+    "th": "เชิญทางนี้ค่ะ นี่คือเมนูของคุณ"
+   },
+   {
+    "who": "you",
+    "en": "Thank you. What do you recommend?",
+    "th": "ขอบคุณ คุณแนะนำอะไรบ้าง",
+    "wrong": [
+     "Please turn right at the corner.",
+     "I am here to see the doctor."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "The fish is very good today.",
+    "th": "วันนี้ปลาอร่อยมากค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Great, I will have the fish.",
+    "th": "ดีเลย ฉันเอาปลานะ",
+    "wrong": [
+     "No, I am not sleepy today.",
+     "Great, I will take a taxi home."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2-03",
+  "group": 2,
+  "title": {
+   "en": "Ordering a meal",
+   "th": "สั่งอาหาร"
+  },
+  "setting": "คุณสั่งอาหารและบอกว่าแพ้อาหาร",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Are you ready to order?",
+    "th": "พร้อมสั่งอาหารหรือยังคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, I would like the chicken soup.",
+    "th": "พร้อมแล้ว ขอซุปไก่ค่ะ",
+    "wrong": [
+     "Yes, I am going to the airport.",
+     "No, the bank is closed today."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Would you like anything to drink?",
+    "th": "รับเครื่องดื่มอะไรไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Just water, please.",
+    "th": "ขอแค่น้ำเปล่าค่ะ",
+    "wrong": [
+     "I will take the red shirt.",
+     "My room is on the third floor."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Do you have any food allergies?",
+    "th": "คุณแพ้อาหารอะไรไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "I am allergic to peanuts.",
+    "th": "ฉันแพ้ถั่วลิสง",
+    "wrong": [
+     "I am going to visit my family.",
+     "My hotel is near the beach."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "No problem. It will be ready soon.",
+    "th": "ไม่มีปัญหาค่ะ อาหารจะเสร็จเร็วๆ นี้"
+   },
+   {
+    "who": "you",
+    "en": "Thank you very much.",
+    "th": "ขอบคุณมากค่ะ",
+    "wrong": [
+     "I need to reschedule my appointment.",
+     "Which gate does it leave from?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2-04",
+  "group": 2,
+  "title": {
+   "en": "Buying a shirt",
+   "th": "ซื้อเสื้อ"
+  },
+  "setting": "คุณเลือกซื้อเสื้อในร้านเสื้อผ้า",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Hello. Can I help you?",
+    "th": "สวัสดีค่ะ ให้ช่วยอะไรไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, do you have this in blue?",
+    "th": "ค่ะ ตัวนี้มีสีฟ้าไหมคะ",
+    "wrong": [
+     "The soup is very spicy.",
+     "The train leaves at nine."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Yes, we have blue. What size?",
+    "th": "มีสีฟ้าค่ะ ไซส์อะไรคะ"
+   },
+   {
+    "who": "you",
+    "en": "A medium size, please.",
+    "th": "ขอไซส์กลางค่ะ",
+    "wrong": [
+     "Two tickets to Phuket, please.",
+     "A quiet room, please."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Would you like to try it on?",
+    "th": "อยากลองใส่ไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, where is the fitting room?",
+    "th": "ค่ะ ห้องลองเสื้ออยู่ที่ไหนคะ",
+    "wrong": [
+     "Yes, where is the bus stop?",
+     "Yes, I would like some soup."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "How does it fit?",
+    "th": "ใส่แล้วเป็นอย่างไรบ้างคะ"
+   },
+   {
+    "who": "you",
+    "en": "It fits well, I will take it.",
+    "th": "พอดีเลย ฉันเอาตัวนี้ค่ะ",
+    "wrong": [
+     "It tastes very good, thank you.",
+     "It leaves at nine o'clock."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2-05",
+  "group": 2,
+  "title": {
+   "en": "Paying the bill",
+   "th": "จ่ายเงิน"
+  },
+  "setting": "คุณกินอาหารเสร็จและขอจ่ายเงินที่ร้าน",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Is everything fine with your meal?",
+    "th": "อาหารเป็นอย่างไรบ้างคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, it was delicious, thank you.",
+    "th": "อร่อยมากค่ะ ขอบคุณ",
+    "wrong": [
+     "Yes, the train is delayed by one hour.",
+     "Yes, I would like a bigger size."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Would you like some dessert?",
+    "th": "รับของหวานไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "No, thanks. Can I have the bill?",
+    "th": "ไม่ค่ะ ขอบคุณ ขอบิลได้ไหมคะ",
+    "wrong": [
+     "No, thanks. Could we have a quiet room?",
+     "Yes, thanks. Is there a bank near here?"
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Sure. Cash or card?",
+    "th": "ได้ค่ะ เงินสดหรือบัตรคะ"
+   },
+   {
+    "who": "you",
+    "en": "I would like to pay by card.",
+    "th": "ฉันขอจ่ายด้วยบัตรค่ะ",
+    "wrong": [
+     "I would like to extend my stay.",
+     "I will take the next bus."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Your total is four hundred baht.",
+    "th": "ยอดรวมสี่ร้อยบาทค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "Here is my card, thank you.",
+    "th": "นี่บัตรของฉันค่ะ ขอบคุณค่ะ",
+    "wrong": [
+     "Please send someone to fix it.",
+     "Thank you, I will see the doctor."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Thank you! Would you like a receipt?",
+    "th": "ขอบคุณค่ะ ต้องการใบเสร็จไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, can I get a receipt, please?",
+    "th": "ค่ะ ขอใบเสร็จด้วยได้ไหมคะ",
+    "wrong": [
+     "Yes, can I get a window seat?",
+     "No, I am allergic to peanuts."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ }
+]

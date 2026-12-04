@@ -1,0 +1,482 @@
+[
+ {
+  "id": "g1-001",
+  "group": 1,
+  "day": 1,
+  "en": "Hello, how are you?",
+  "th": "สวัสดี สบายดีไหม",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "Hello, who are you?",
+   "Hi, how old are you?"
+  ]
+ },
+ {
+  "id": "g1-002",
+  "group": 1,
+  "day": 1,
+  "en": "My name is Anna.",
+  "th": "ฉันชื่อแอนนา",
+  "distractors": [
+   "called",
+   "am"
+  ],
+  "foils": [
+   "My game is Anna.",
+   "Her name is Anna."
+  ]
+ },
+ {
+  "id": "g1-003",
+  "group": 1,
+  "day": 1,
+  "en": "Nice to meet you.",
+  "th": "ยินดีที่ได้รู้จักนะ",
+  "distractors": [
+   "elephant",
+   "window"
+  ],
+  "foils": [
+   "Nice to meat you.",
+   "Nice to beat you."
+  ]
+ },
+ {
+  "id": "g1-004",
+  "group": 1,
+  "day": 1,
+  "en": "Good morning, my friends.",
+  "th": "สวัสดีตอนเช้านะเพื่อน ๆ",
+  "distractors": [
+   "ticket",
+   "chair"
+  ],
+  "foils": [
+   "Good warning, my friends.",
+   "Good morning, my fiends."
+  ]
+ },
+ {
+  "id": "g1-005",
+  "group": 1,
+  "day": 2,
+  "en": "I am fine, thanks.",
+  "th": "สบายดี ขอบคุณนะ",
+  "distractors": [
+   "banana",
+   "pencil"
+  ],
+  "foils": [
+   "I am nine, thanks.",
+   "I am fine, tanks."
+  ]
+ },
+ {
+  "id": "g1-006",
+  "group": 1,
+  "day": 2,
+  "en": "See you tomorrow, then.",
+  "th": "งั้นเจอกันพรุ่งนี้นะ",
+  "distractors": [
+   "elephant",
+   "chair"
+  ],
+  "foils": [
+   "Sea you tomorrow, then.",
+   "See you tomorrow, when?"
+  ]
+ },
+ {
+  "id": "g1-007",
+  "group": 1,
+  "day": 2,
+  "en": "Excuse me, one moment.",
+  "th": "ขอโทษนะ ขอเวลาสักครู่",
+  "distractors": [
+   "umbrella",
+   "banana"
+  ],
+  "foils": [
+   "Excuse me, one comment.",
+   "Excuse them, one moment."
+  ]
+ },
+ {
+  "id": "g1-008",
+  "group": 1,
+  "day": 2,
+  "en": "Thank you very much.",
+  "th": "ขอบคุณมากเลย",
+  "distractors": [
+   "banana",
+   "pencil"
+  ],
+  "foils": [
+   "Think you very much.",
+   "Thank you very mud."
+  ]
+ },
+ {
+  "id": "g1-009",
+  "group": 1,
+  "day": 3,
+  "en": "Where are you from?",
+  "th": "คุณมาจากไหนเหรอ",
+  "distractors": [
+   "banana",
+   "ticket"
+  ],
+  "foils": [
+   "Where are you going?",
+   "Wear are you from?"
+  ]
+ },
+ {
+  "id": "g1-010",
+  "group": 1,
+  "day": 3,
+  "en": "I am from Thailand.",
+  "th": "ฉันมาจากประเทศไทย",
+  "distractors": [
+   "live",
+   "visit"
+  ],
+  "foils": [
+   "I am from Taiwan.",
+   "I am in Thailand."
+  ]
+ },
+ {
+  "id": "g1-011",
+  "group": 1,
+  "day": 3,
+  "en": "Good night, sleep well.",
+  "th": "ราตรีสวัสดิ์ นอนหลับฝันดีนะ",
+  "distractors": [
+   "elephant",
+   "pencil"
+  ],
+  "foils": [
+   "Good light, sleep well.",
+   "Good night, sleep wall."
+  ]
+ },
+ {
+  "id": "g1-012",
+  "group": 1,
+  "day": 3,
+  "en": "Sorry, I am late.",
+  "th": "ขอโทษที ฉันมาสาย",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "Sorry, I am eight.",
+   "Sorry, I am lost."
+  ]
+ },
+ {
+  "id": "g1-013",
+  "group": 1,
+  "day": 4,
+  "en": "What do you do?",
+  "th": "คุณทำงานอะไรเหรอ",
+  "distractors": [
+   "umbrella",
+   "ticket"
+  ],
+  "foils": [
+   "What do you drink?",
+   "Where do you do?"
+  ]
+ },
+ {
+  "id": "g1-014",
+  "group": 1,
+  "day": 4,
+  "en": "I work as an engineer.",
+  "th": "ฉันทำงานเป็นวิศวกร",
+  "distractors": [
+   "teacher",
+   "live"
+  ],
+  "foils": [
+   "I walk as an engineer.",
+   "She works as an engineer."
+  ]
+ },
+ {
+  "id": "g1-015",
+  "group": 1,
+  "day": 4,
+  "en": "How is your day going?",
+  "th": "วันนี้เป็นยังไงบ้าง",
+  "distractors": [
+   "banana",
+   "pencil"
+  ],
+  "foils": [
+   "How is your dog going?",
+   "Who is your day going?"
+  ]
+ },
+ {
+  "id": "g1-016",
+  "group": 1,
+  "day": 4,
+  "en": "It is nice to see you.",
+  "th": "ดีใจที่ได้เจอนะ",
+  "distractors": [
+   "elephant",
+   "banana"
+  ],
+  "foils": [
+   "It is nice to sing you.",
+   "It is mice to see you."
+  ]
+ },
+ {
+  "id": "g1-017",
+  "group": 1,
+  "day": 5,
+  "en": "Can you say that again?",
+  "th": "พูดอีกทีได้ไหม",
+  "distractors": [
+   "banana",
+   "umbrella"
+  ],
+  "foils": [
+   "Can you stay at again?",
+   "Can you pay that again?"
+  ]
+ },
+ {
+  "id": "g1-018",
+  "group": 1,
+  "day": 5,
+  "en": "I do not understand, sorry.",
+  "th": "ฉันไม่เข้าใจ ขอโทษนะ",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "I do not understate, sorry.",
+   "I do not remember, sorry."
+  ]
+ },
+ {
+  "id": "g1-019",
+  "group": 1,
+  "day": 5,
+  "en": "The weather is nice today.",
+  "th": "วันนี้อากาศดีนะ",
+  "distractors": [
+   "banana",
+   "elephant"
+  ],
+  "foils": [
+   "The leather is nice today.",
+   "The weather is nice tonight."
+  ]
+ },
+ {
+  "id": "g1-020",
+  "group": 1,
+  "day": 5,
+  "en": "It is very hot today.",
+  "th": "วันนี้ร้อนมากเลย",
+  "distractors": [
+   "banana",
+   "chair"
+  ],
+  "foils": [
+   "It is very hat today.",
+   "It is very hot tonight."
+  ]
+ },
+ {
+  "id": "g1-021",
+  "group": 1,
+  "day": 6,
+  "en": "Do you have any plans today?",
+  "th": "วันนี้คุณมีแผนอะไรไหม",
+  "distractors": [
+   "banana",
+   "umbrella"
+  ],
+  "foils": [
+   "Do you have any plants today?",
+   "Do you have any pets today?"
+  ]
+ },
+ {
+  "id": "g1-022",
+  "group": 1,
+  "day": 6,
+  "en": "I am going to the market.",
+  "th": "ฉันกำลังจะไปตลาดนะ",
+  "distractors": [
+   "banana",
+   "elephant"
+  ],
+  "foils": [
+   "I am growing to the market.",
+   "I am going to the park."
+  ]
+ },
+ {
+  "id": "g1-023",
+  "group": 1,
+  "day": 6,
+  "en": "Let's have lunch together.",
+  "th": "ไปกินข้าวเที่ยงด้วยกันเถอะ",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "Let's half lunch together.",
+   "Let's have launch together."
+  ]
+ },
+ {
+  "id": "g1-024",
+  "group": 1,
+  "day": 6,
+  "en": "Have a nice day, Anna.",
+  "th": "ขอให้วันนี้เป็นวันที่ดีนะแอนนา",
+  "distractors": [
+   "banana",
+   "umbrella"
+  ],
+  "foils": [
+   "Save a nice day, Anna.",
+   "Have a nice trip, Anna."
+  ]
+ },
+ {
+  "id": "g1-025",
+  "group": 1,
+  "day": 7,
+  "en": "What are you doing this weekend?",
+  "th": "สุดสัปดาห์นี้คุณจะทำอะไรเหรอ",
+  "distractors": [
+   "banana",
+   "pencil"
+  ],
+  "foils": [
+   "Where are you going this weekend?",
+   "What are you doing this evening?"
+  ]
+ },
+ {
+  "id": "g1-026",
+  "group": 1,
+  "day": 7,
+  "en": "I usually stay at home on Sundays.",
+  "th": "ปกติวันอาทิตย์ฉันอยู่บ้านนะ",
+  "distractors": [
+   "banana",
+   "elephant"
+  ],
+  "foils": [
+   "I usually stay at work on Sundays.",
+   "I usually play at home on Sundays."
+  ]
+ },
+ {
+  "id": "g1-027",
+  "group": 1,
+  "day": 7,
+  "en": "Would you like some tea or coffee?",
+  "th": "รับชาหรือกาแฟดี",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "Would you like some tea or cake?",
+   "Could you like some tea or coffee?"
+  ]
+ },
+ {
+  "id": "g1-028",
+  "group": 1,
+  "day": 7,
+  "en": "My family lives in a small town.",
+  "th": "ครอบครัวฉันอยู่ในเมืองเล็ก ๆ",
+  "distractors": [
+   "banana",
+   "pencil"
+  ],
+  "foils": [
+   "My family lives in a big city.",
+   "My friend lives in a small town."
+  ]
+ },
+ {
+  "id": "g1-029",
+  "group": 1,
+  "day": 8,
+  "en": "It was nice talking to you today.",
+  "th": "ดีใจที่ได้คุยกับคุณวันนี้นะ",
+  "distractors": [
+   "banana",
+   "window"
+  ],
+  "foils": [
+   "It was nice walking to you today.",
+   "It was nice talking to you yesterday."
+  ]
+ },
+ {
+  "id": "g1-030",
+  "group": 1,
+  "day": 8,
+  "en": "Please let me know if you are free.",
+  "th": "ถ้าคุณว่างก็บอกฉันด้วยนะ",
+  "distractors": [
+   "banana",
+   "elephant"
+  ],
+  "foils": [
+   "Please let me go if you are free.",
+   "Please let me know if you are busy."
+  ]
+ },
+ {
+  "id": "g1-031",
+  "group": 1,
+  "day": 8,
+  "en": "I hope we can talk again soon.",
+  "th": "หวังว่าเราจะได้คุยกันอีกเร็ว ๆ นี้",
+  "distractors": [
+   "banana",
+   "chair"
+  ],
+  "foils": [
+   "I hope we can walk again soon.",
+   "I hope we can talk again tomorrow."
+  ]
+ },
+ {
+  "id": "g1-032",
+  "group": 1,
+  "day": 8,
+  "en": "Thank you for waiting, see you later.",
+  "th": "ขอบคุณที่รอนะ แล้วเจอกัน",
+  "distractors": [
+   "banana",
+   "ticket"
+  ],
+  "foils": [
+   "Thank you for waiting, see you tomorrow.",
+   "Thanks for waiting, say you later."
+  ]
+ }
+]

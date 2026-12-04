@@ -1,0 +1,422 @@
+[
+ {
+  "id": "g2-001",
+  "group": 2,
+  "day": 9,
+  "en": "Can I see the menu, please?",
+  "th": "ขอดูเมนูหน่อยได้ไหม",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Can I see the manager, please?",
+   "Can I pay the bill, please?"
+  ]
+ },
+ {
+  "id": "g2-002",
+  "group": 2,
+  "day": 9,
+  "en": "A table for two, please.",
+  "th": "ขอโต๊ะสำหรับสองที่หน่อย",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "A table by the door, please.",
+   "A table for four, please."
+  ]
+ },
+ {
+  "id": "g2-003",
+  "group": 2,
+  "day": 9,
+  "en": "I would like the chicken soup.",
+  "th": "ขอซุปไก่หน่อย",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "I would like the chicken salad.",
+   "I would not like the chicken soup."
+  ]
+ },
+ {
+  "id": "g2-004",
+  "group": 2,
+  "day": 9,
+  "en": "Is this dish very spicy?",
+  "th": "จานนี้เผ็ดมากไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Is this salad very spicy?",
+   "Is this dish very sweet?"
+  ]
+ },
+ {
+  "id": "g2-005",
+  "group": 2,
+  "day": 10,
+  "en": "Do you have any vegetarian dishes?",
+  "th": "มีอาหารมังสวิรัติบ้างไหม",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Do you have any free tables?",
+   "Did you have any vegetarian dishes?"
+  ]
+ },
+ {
+  "id": "g2-006",
+  "group": 2,
+  "day": 10,
+  "en": "I am allergic to peanuts.",
+  "th": "ฉันแพ้ถั่วลิสง",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "I am afraid of peanuts.",
+   "I am allergic to pets."
+  ]
+ },
+ {
+  "id": "g2-007",
+  "group": 2,
+  "day": 10,
+  "en": "Could we have some water, please?",
+  "th": "ขอน้ำหน่อยได้ไหม",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "Could we have some wine, please?",
+   "Could we leave some water, please?"
+  ]
+ },
+ {
+  "id": "g2-008",
+  "group": 2,
+  "day": 10,
+  "en": "We are ready to order now.",
+  "th": "พวกเราพร้อมสั่งอาหารแล้ว",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "We are ready to pay now.",
+   "We are not ready to order yet."
+  ]
+ },
+ {
+  "id": "g2-009",
+  "group": 2,
+  "day": 11,
+  "en": "Can I get a coffee, please?",
+  "th": "ขอกาแฟแก้วหนึ่งหน่อย",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Can I get a coat, please?",
+   "Can I pay for coffee, please?"
+  ]
+ },
+ {
+  "id": "g2-010",
+  "group": 2,
+  "day": 11,
+  "en": "I would like a small latte.",
+  "th": "ขอลาเต้แก้วเล็กหน่อย",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "I would like a large latte.",
+   "I would like a small tea."
+  ]
+ },
+ {
+  "id": "g2-011",
+  "group": 2,
+  "day": 11,
+  "en": "Is there sugar on the table?",
+  "th": "มีน้ำตาลอยู่บนโต๊ะไหม",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Is there sugar in the coffee?",
+   "Is there a chair at the table?"
+  ]
+ },
+ {
+  "id": "g2-012",
+  "group": 2,
+  "day": 11,
+  "en": "Can I have it to go?",
+  "th": "ขอเอากลับบ้านได้ไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Can I have it for free?",
+   "Can I have it to share?"
+  ]
+ },
+ {
+  "id": "g2-013",
+  "group": 2,
+  "day": 12,
+  "en": "Do you have oat milk?",
+  "th": "มีนมข้าวโอ๊ตไหม",
+  "distractors": [
+   "unless",
+   "than"
+  ],
+  "foils": [
+   "Do you have oat cookies?",
+   "Did you have oat milk?"
+  ]
+ },
+ {
+  "id": "g2-014",
+  "group": 2,
+  "day": 12,
+  "en": "Can I pay by card here?",
+  "th": "จ่ายด้วยบัตรที่นี่ได้ไหม",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Can I pay by cash here?",
+   "Can I park my car here?"
+  ]
+ },
+ {
+  "id": "g2-015",
+  "group": 2,
+  "day": 12,
+  "en": "How much is this cake?",
+  "th": "เค้กชิ้นนี้ราคาเท่าไหร่",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "How old is this cake?",
+   "How big is this cake?"
+  ]
+ },
+ {
+  "id": "g2-016",
+  "group": 2,
+  "day": 12,
+  "en": "I will have the same, please.",
+  "th": "ขอเหมือนกันนะ",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "I will have the salad, please.",
+   "I will leave the same, please."
+  ]
+ },
+ {
+  "id": "g2-017",
+  "group": 2,
+  "day": 13,
+  "en": "How much does this shirt cost?",
+  "th": "เสื้อตัวนี้ราคาเท่าไหร่",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "How much does this shoe cost?",
+   "How long is this shirt?"
+  ]
+ },
+ {
+  "id": "g2-018",
+  "group": 2,
+  "day": 13,
+  "en": "Do you have this in blue?",
+  "th": "ตัวนี้มีสีน้ำเงินไหม",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "Do you have this in black?",
+   "Do you have a bike in blue?"
+  ]
+ },
+ {
+  "id": "g2-019",
+  "group": 2,
+  "day": 13,
+  "en": "Can I try this on?",
+  "th": "ขอลองใส่ได้ไหม",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "Can I buy this one?",
+   "Can I try this song?"
+  ]
+ },
+ {
+  "id": "g2-020",
+  "group": 2,
+  "day": 13,
+  "en": "Where is the fitting room?",
+  "th": "ห้องลองเสื้ออยู่ตรงไหน",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Where is the dining room?",
+   "Where is the fire exit?"
+  ]
+ },
+ {
+  "id": "g2-021",
+  "group": 2,
+  "day": 14,
+  "en": "Do you have a bigger size?",
+  "th": "มีไซส์ใหญ่กว่านี้ไหม",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "Do you have a smaller size?",
+   "Do you have a bigger shoe?"
+  ]
+ },
+ {
+  "id": "g2-022",
+  "group": 2,
+  "day": 14,
+  "en": "It is a little too expensive.",
+  "th": "แพงไปหน่อย",
+  "distractors": [
+   "ago",
+   "than"
+  ],
+  "foils": [
+   "It is a little too cheap.",
+   "It is not expensive at all."
+  ]
+ },
+ {
+  "id": "g2-023",
+  "group": 2,
+  "day": 14,
+  "en": "I will take this one.",
+  "th": "เอาอันนี้แล้วกัน",
+  "distractors": [
+   "ago",
+   "although"
+  ],
+  "foils": [
+   "I will take two of these.",
+   "I will make this one."
+  ]
+ },
+ {
+  "id": "g2-024",
+  "group": 2,
+  "day": 14,
+  "en": "Do you accept credit cards?",
+  "th": "รับบัตรเครดิตไหม",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "Do you accept bus cards?",
+   "Do you sell credit cards?"
+  ]
+ },
+ {
+  "id": "g2-025",
+  "group": 2,
+  "day": 15,
+  "en": "Can I get a receipt, please?",
+  "th": "ขอใบเสร็จหน่อยได้ไหม",
+  "distractors": [
+   "than",
+   "ago"
+  ],
+  "foils": [
+   "Can I get a fork, please?",
+   "Can I get a napkin, please?"
+  ]
+ },
+ {
+  "id": "g2-026",
+  "group": 2,
+  "day": 15,
+  "en": "Could you wrap it for me?",
+  "th": "ช่วยห่อให้หน่อยได้ไหม",
+  "distractors": [
+   "than",
+   "unless"
+  ],
+  "foils": [
+   "Could you wrap it for her?",
+   "Could you hide it from me?"
+  ]
+ },
+ {
+  "id": "g2-027",
+  "group": 2,
+  "day": 15,
+  "en": "I am just looking, thank you.",
+  "th": "ขอดูเฉย ๆ ก่อนนะ ขอบคุณ",
+  "distractors": [
+   "although",
+   "ago"
+  ],
+  "foils": [
+   "I am just waiting, thank you.",
+   "I am just paying, thank you."
+  ]
+ },
+ {
+  "id": "g2-028",
+  "group": 2,
+  "day": 15,
+  "en": "What time do you close today?",
+  "th": "วันนี้ร้านปิดกี่โมง",
+  "distractors": [
+   "whether",
+   "than"
+  ],
+  "foils": [
+   "What time do you open today?",
+   "What time did you close yesterday?"
+  ]
+ }
+]

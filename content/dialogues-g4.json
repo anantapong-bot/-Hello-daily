@@ -1,0 +1,399 @@
+[
+ {
+  "id": "d4-01",
+  "group": 4,
+  "title": {
+   "en": "Feeling tired",
+   "th": "รู้สึกเหนื่อย"
+  },
+  "setting": "เพื่อนร่วมงานสังเกตว่าคุณดูเหนื่อยๆ",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "You look tired today. Are you okay?",
+    "th": "วันนี้คุณดูเหนื่อย เป็นอะไรหรือเปล่า"
+   },
+   {
+    "who": "you",
+    "en": "I did not sleep well last night.",
+    "th": "เมื่อคืนฉันนอนไม่ค่อยหลับ",
+    "wrong": [
+     "I am going to the airport.",
+     "I would like a small latte."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Oh no. Do you have a headache?",
+    "th": "โอ้ ไม่นะ ปวดหัวด้วยหรือเปล่า"
+   },
+   {
+    "who": "you",
+    "en": "Yes, I have had a headache all day.",
+    "th": "ใช่ ฉันปวดหัวมาทั้งวันเลย",
+    "wrong": [
+     "Yes, the station is next to the bank.",
+     "Yes, I have one bag to check."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Oh no. Please take it easy today.",
+    "th": "โอ้ ไม่นะ วันนี้พักผ่อนนะ"
+   },
+   {
+    "who": "you",
+    "en": "Thanks, I think I need to lie down.",
+    "th": "ขอบคุณ ฉันคิดว่าต้องนอนพักสักหน่อย",
+    "wrong": [
+     "Thanks, I would like a bigger size.",
+     "Thanks, I will take a window seat."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d4-02",
+  "group": 4,
+  "title": {
+   "en": "Catching a cold",
+   "th": "เป็นหวัด"
+  },
+  "setting": "คุณไอบ่อยและเพื่อนร่วมงานถามไถ่",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "You are coughing a lot today.",
+    "th": "วันนี้คุณไอบ่อยมากเลย"
+   },
+   {
+    "who": "you",
+    "en": "I think I am getting a cold.",
+    "th": "ฉันว่าฉันกำลังจะเป็นหวัด",
+    "wrong": [
+     "I think the bus is late.",
+     "I think the soup is very spicy."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Oh no. Do you need some tissues?",
+    "th": "โอ้ ไม่นะ ต้องการทิชชู่ไหม"
+   },
+   {
+    "who": "you",
+    "en": "Yes, do you have any, please?",
+    "th": "ค่ะ คุณมีไหมคะ",
+    "wrong": [
+     "No, I do not accept credit cards.",
+     "No, my flight leaves tomorrow."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Here you go. Feel better soon.",
+    "th": "นี่ค่ะ หายไวๆ นะคะ"
+   },
+   {
+    "who": "you",
+    "en": "Thank you, that is very kind.",
+    "th": "ขอบคุณ ใจดีมากเลย",
+    "wrong": [
+     "Thank you, I will take a taxi.",
+     "Sorry, I do not eat peanuts."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d4-03",
+  "group": 4,
+  "title": {
+   "en": "Making an appointment",
+   "th": "นัดหมาย"
+  },
+  "setting": "คุณโทรไปนัดหมายกับคลินิก",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Good morning. How can I help you?",
+    "th": "สวัสดีตอนเช้าค่ะ ให้ช่วยอะไรคะ"
+   },
+   {
+    "who": "you",
+    "en": "I would like to make an appointment.",
+    "th": "ฉันต้องการนัดหมายค่ะ",
+    "wrong": [
+     "I would like to extend my stay.",
+     "I would like the chicken soup."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "What day would you like to come?",
+    "th": "คุณอยากมาวันไหนคะ"
+   },
+   {
+    "who": "you",
+    "en": "Do you have any openings tomorrow afternoon?",
+    "th": "พรุ่งนี้บ่ายมีคิวว่างไหมคะ",
+    "wrong": [
+     "The train leaves at nine.",
+     "I am going to the market."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Yes, we have two o'clock.",
+    "th": "มีค่ะ เวลาบ่ายสองโมง"
+   },
+   {
+    "who": "you",
+    "en": "Two o'clock is perfect, thank you.",
+    "th": "บ่ายสองโมงดีเลยค่ะ ขอบคุณค่ะ",
+    "wrong": [
+     "Sorry, I cannot open the file.",
+     "Thanks, the gate is twelve."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Would you like a reminder message?",
+    "th": "ต้องการให้ส่งข้อความเตือนไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Yes, please send me a reminder message.",
+    "th": "ค่ะ ช่วยส่งข้อความเตือนด้วยนะคะ",
+    "wrong": [
+     "Yes, please send someone to fix it.",
+     "No, I am not allergic to peanuts."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d4-04",
+  "group": 4,
+  "title": {
+   "en": "Changing an appointment",
+   "th": "เปลี่ยนนัด"
+  },
+  "setting": "คุณโทรขอเลื่อนนัดที่คลินิก",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Hello, this is the clinic. Can I help you?",
+    "th": "สวัสดีค่ะ นี่คือคลินิก ให้ช่วยอะไรคะ"
+   },
+   {
+    "who": "you",
+    "en": "I need to reschedule my appointment, please.",
+    "th": "ฉันขอเลื่อนนัดค่ะ",
+    "wrong": [
+     "I need to buy a ticket, please.",
+     "I need a bigger size, please."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Which appointment is it?",
+    "th": "นัดครั้งไหนคะ"
+   },
+   {
+    "who": "you",
+    "en": "It is my appointment on Friday.",
+    "th": "เป็นนัดวันศุกร์ค่ะ",
+    "wrong": [
+     "It is my flight to Phuket.",
+     "It is my favorite dish."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Can you come on Monday instead?",
+    "th": "มาวันจันทร์แทนได้ไหมคะ"
+   },
+   {
+    "who": "you",
+    "en": "Sorry, can we move it to next week?",
+    "th": "ขอโทษค่ะ ย้ายไปสัปดาห์หน้าได้ไหมคะ",
+    "wrong": [
+     "Sorry, can we have the bill, please?",
+     "Sorry, can I get extra towels?"
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Yes, next Tuesday at ten is open.",
+    "th": "ได้ค่ะ วันอังคารหน้าเวลาสิบโมงว่างค่ะ"
+   },
+   {
+    "who": "you",
+    "en": "That works for me, thank you.",
+    "th": "เวลานั้นสะดวกค่ะ ขอบคุณค่ะ",
+    "wrong": [
+     "Please take the next bus, thank you.",
+     "I am from Thailand, thank you."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d4-05",
+  "group": 4,
+  "title": {
+   "en": "A favour from a coworker",
+   "th": "ขอความช่วยเหลือเพื่อนร่วมงาน"
+  },
+  "setting": "คุณคุยกับเพื่อนร่วมงานเรื่องงานในออฟฟิศ",
+  "turns": [
+   {
+    "who": "npc",
+    "en": "Do you have a minute to talk?",
+    "th": "คุณมีเวลาคุยสักครู่ไหม"
+   },
+   {
+    "who": "you",
+    "en": "Sure, what is it about?",
+    "th": "ได้เลย เรื่องอะไรเหรอ",
+    "wrong": [
+     "Sure, I will have the soup.",
+     "Sure, a table for two."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Could you send me the file?",
+    "th": "ช่วยส่งไฟล์ให้ฉันได้ไหม"
+   },
+   {
+    "who": "you",
+    "en": "Sure, I will send it now.",
+    "th": "ได้เลย เดี๋ยวส่งให้ตอนนี้",
+    "wrong": [
+     "Sure, I will take the next train.",
+     "Sure, I will pay by card."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Thanks. The meeting starts at half past ten.",
+    "th": "ขอบคุณ ประชุมเริ่มสิบโมงครึ่ง"
+   },
+   {
+    "who": "you",
+    "en": "Okay, I will finish this report before that.",
+    "th": "โอเค ฉันจะทำรายงานนี้ให้เสร็จก่อนนั้น",
+    "wrong": [
+     "Okay, I will take a window seat.",
+     "Okay, I will have a small latte."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Can you cover for me for an hour?",
+    "th": "ช่วยดูแทนฉันสักชั่วโมงได้ไหม"
+   },
+   {
+    "who": "you",
+    "en": "Sure, no problem. I am happy to help.",
+    "th": "ได้เลย ไม่มีปัญหา ยินดีช่วยนะ",
+    "wrong": [
+     "No, thanks. I would like a receipt.",
+     "Sorry, I do not accept credit cards."
+    ],
+    "distractors": [
+     "elephant",
+     "guitar"
+    ]
+   },
+   {
+    "who": "npc",
+    "en": "Thanks a lot. I owe you one.",
+    "th": "ขอบคุณมาก ฉันติดหนี้คุณหนึ่งครั้งนะ"
+   },
+   {
+    "who": "you",
+    "en": "Do not worry about it. See you later.",
+    "th": "ไม่ต้องห่วงเลย เจอกันนะ",
+    "wrong": [
+     "Do not worry, the flight leaves at six.",
+     "Please wrap it for me, thanks."
+    ],
+    "distractors": [
+     "pencil",
+     "giraffe"
+    ]
+   }
+  ]
+ }
+]

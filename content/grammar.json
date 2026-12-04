@@ -1,0 +1,154 @@
+[
+ {
+  "id": "be-verb",
+  "title": "Verb to be: am, is, are",
+  "body": "ภาษาไทยพูดว่า \"ฉันเหนื่อย\" ได้เลย แต่ภาษาอังกฤษต้องมีกริยา be เสมอ ใช้ I am, he/she/it is, you/we/they are เช่น I am tired. ใช้บอกว่าใครเป็นอะไร อยู่ที่ไหน หรือรู้สึกอย่างไร ถ้าปฏิเสธให้เติม not หลัง be เช่น She is not here.",
+  "examples": [
+   {
+    "en": "I am a teacher.",
+    "th": "ฉันเป็นครู"
+   },
+   {
+    "en": "She is at home.",
+    "th": "เธออยู่ที่บ้าน"
+   },
+   {
+    "en": "They are not tired.",
+    "th": "พวกเขาไม่เหนื่อย"
+   }
+  ]
+ },
+ {
+  "id": "a-an-the",
+  "title": "a, an และ the",
+  "body": "ภาษาไทยไม่ต้องมีคำนำหน้านามเอกพจน์ แต่ภาษาอังกฤษต้องมี ใช้ a หน้าเสียงพยัญชนะ (a book) และ an หน้าเสียงสระ (an apple) เมื่อพูดถึงของชิ้นหนึ่งที่ยังไม่เจาะจง ใช้ the เมื่อทั้งสองฝ่ายรู้ว่าหมายถึงอันไหน เช่น The book is on the table.",
+  "examples": [
+   {
+    "en": "I have a dog.",
+    "th": "ฉันมีหมาหนึ่งตัว"
+   },
+   {
+    "en": "She eats an apple.",
+    "th": "เธอกินแอปเปิลหนึ่งลูก"
+   },
+   {
+    "en": "The dog is very friendly.",
+    "th": "หมาตัวนั้นเป็นมิตรมาก"
+   }
+  ]
+ },
+ {
+  "id": "present-simple",
+  "title": "Present simple: เรื่องที่ทำเป็นประจำ",
+  "body": "ใช้พูดถึงสิ่งที่ทำเป็นประจำหรือเป็นความจริง เช่น I work every day. กริยาไม่เปลี่ยนรูปกับ I, you, we, they แต่ถ้าประธานเป็น he, she, it หรือคนเดียว สิ่งเดียว ต้องเติม s หรือ es ที่กริยา เช่น She works here. ภาษาไทยไม่ต้องเปลี่ยนรูปคำ จึงลืมเติม s ได้ง่าย",
+  "examples": [
+   {
+    "en": "I drink coffee every morning.",
+    "th": "ฉันดื่มกาแฟทุกเช้า"
+   },
+   {
+    "en": "He works near my house.",
+    "th": "เขาทำงานใกล้บ้านฉัน"
+   },
+   {
+    "en": "My sister likes tea.",
+    "th": "พี่สาวฉันชอบชา"
+   }
+  ]
+ },
+ {
+  "id": "do-does-questions",
+  "title": "ถามด้วย do และ does",
+  "body": "คำถามแบบใช่หรือไม่ใช่ ให้วาง Do หรือ Does ไว้หน้าประโยค แล้วใช้กริยาแบบไม่เติม s ใช้ Do กับ I, you, we, they และใช้ Does กับ he, she, it เช่น Do you like tea? Does she like tea? ตอนตอบสั้น ๆ พูดว่า Yes, I do. หรือ No, she does not.",
+  "examples": [
+   {
+    "en": "Do you like coffee?",
+    "th": "คุณชอบกาแฟไหม"
+   },
+   {
+    "en": "Does he live here?",
+    "th": "เขาอาศัยอยู่ที่นี่ไหม"
+   },
+   {
+    "en": "Do they work on Sunday?",
+    "th": "พวกเขาทำงานวันอาทิตย์ไหม"
+   }
+  ]
+ },
+ {
+  "id": "would-like-can-i",
+  "title": "Would like และ Can I",
+  "body": "เวลาขอของหรือสั่งอาหารอย่างสุภาพ ใช้ I would like ... (พูดย่อว่า I'd like ...) แปลว่า ฉันอยากได้ ... หรือใช้ Can I have ...? แปลว่า ขอ ... ได้ไหม ถ้าจะขออนุญาตทำสิ่งใด ใช้ Can I + กริยา เช่น Can I sit here? ส่วน Can I help you? เป็นประโยคที่พนักงานถามคุณ แปลว่า มีอะไรให้ช่วยไหม",
+  "examples": [
+   {
+    "en": "I would like a coffee, please.",
+    "th": "ขอกาแฟหนึ่งแก้ว"
+   },
+   {
+    "en": "Can I have some water?",
+    "th": "ขอน้ำหน่อยได้ไหม"
+   },
+   {
+    "en": "Can I sit here?",
+    "th": "ฉันนั่งตรงนี้ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "there-is-are",
+  "title": "There is และ There are",
+  "body": "ใช้บอกว่ามีอะไรอยู่ที่ไหน ภาษาไทยใช้คำว่า มี ภาษาอังกฤษใช้ There is กับสิ่งเดียว และ There are กับหลายสิ่ง เช่น There is a bank here. There are two banks here. ถ้าปฏิเสธใช้ There is not หรือ There are not และถามว่า Is there a bank near here?",
+  "examples": [
+   {
+    "en": "There is a cat on the sofa.",
+    "th": "มีแมวตัวหนึ่งอยู่บนโซฟา"
+   },
+   {
+    "en": "There are two chairs here.",
+    "th": "มีเก้าอี้สองตัวอยู่ที่นี่"
+   },
+   {
+    "en": "Is there a bank near here?",
+    "th": "แถวนี้มีธนาคารไหม"
+   }
+  ]
+ },
+ {
+  "id": "prepositions-place",
+  "title": "บุพบทบอกที่อยู่: in, on, at",
+  "body": "ใช้ in เมื่ออยู่ข้างในที่ที่มีขอบเขต เช่น in the box, in Bangkok ใช้ on เมื่อวางอยู่บนพื้นผิว เช่น on the table ใช้ at กับจุดหรือสถานที่ที่ไปทำกิจกรรม เช่น at the station, at home ภาษาไทยมักใช้คำว่า ที่ หรือ ใน ซึ่งต้องเลือกคำอังกฤษให้ตรงกับความหมาย",
+  "examples": [
+   {
+    "en": "The keys are in my bag.",
+    "th": "กุญแจอยู่ในกระเป๋าของฉัน"
+   },
+   {
+    "en": "The phone is on the table.",
+    "th": "โทรศัพท์อยู่บนโต๊ะ"
+   },
+   {
+    "en": "I am at the station.",
+    "th": "ฉันอยู่ที่สถานี"
+   }
+  ]
+ },
+ {
+  "id": "this-that-these-those",
+  "title": "this, that, these และ those",
+  "body": "ใช้ชี้บอกสิ่งของ this (อันนี้) และ these (พวกนี้) ใช้กับของที่อยู่ใกล้ตัว ส่วน that (อันนั้น) และ those (พวกนั้น) ใช้กับของที่อยู่ไกลออกไป this และ that ใช้กับของชิ้นเดียว these และ those ใช้กับของหลายชิ้น เช่น These are my shoes.",
+  "examples": [
+   {
+    "en": "This is my phone.",
+    "th": "นี่คือโทรศัพท์ของฉัน"
+   },
+   {
+    "en": "That bus goes to the airport.",
+    "th": "รถบัสคันนั้นไปสนามบิน"
+   },
+   {
+    "en": "These apples are fresh.",
+    "th": "แอปเปิลพวกนี้สดมาก"
+   }
+  ]
+ }
+]
